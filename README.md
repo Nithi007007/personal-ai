@@ -598,4 +598,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Built with ❤️ using Python, FastAPI, and modern AI technologies**#   p e r s o n a l - a i  
+ #   p e r s o n a l - a i  
  
